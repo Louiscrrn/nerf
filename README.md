@@ -1,7 +1,7 @@
 # NeRF Implementation (PyTorch)
 
 This project is a PyTorch implementation of a Neural Radiance Field (NeRF) 
-trained and tested on the Lego dataset (Blender). Includes positional encoding, hierarchical sampling, and volumetric rendering.
+trained and tested on the Lego dataset (Blender). Includes positional encoding, stratified sampling, and volumetric rendering.
 
 ## Project structure
 
